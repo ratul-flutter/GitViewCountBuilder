@@ -237,6 +237,8 @@ Widget build(BuildContext context) {
 
                      SizedBox(height: 8),
 
+                     Text("Send", textAlign: TextAlign.center,
+                       style: TextStyle(
                          fontSize: 14,
                          fontWeight: FontWeight.bold,
                        ),
